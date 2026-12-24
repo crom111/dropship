@@ -4,9 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f7f5ee">
-<meta name="description" content="A little more room for your favorite passenger. Meet the Wag & Wonder Back-Seat Extender.">
-
 <title>Wag &amp; Wonder — A little more play.</title>
+<meta name="description" content="The Back-Seat Extender by Wag & Wonder. Buy one, get one free: choose two colors for your next adventure.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,115 +18,111 @@
   --olive:#46513b;
   --sage:#e7e9df;
   --rust:#a45b40;
-  --muted:#73796b;
+  --muted:#707769;
   --line:#dcded2;
   --serif:'DM Serif Display',Georgia,serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:105px}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
 body{
   margin:0;
-  color:var(--ink);
   background:var(--paper);
+  color:var(--ink);
   font:16px/1.7 'DM Sans',Arial,sans-serif;
   -webkit-font-smoothing:antialiased;
 }
 body.lock{overflow:hidden}
 h1,h2,h3,p,figure{margin:0}
 a{color:inherit;text-decoration:none}
-button,input{font:inherit;color:inherit}
-button{cursor:pointer;border-radius:0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
 button,a{-webkit-tap-highlight-color:transparent}
 img{display:block;max-width:100%}
-button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{
-  outline:2px solid var(--rust);
-  outline-offset:5px;
-}
 [hidden]{display:none!important}
-.wrap{width:min(1370px,calc(100% - 100px));margin:auto}
+button:focus-visible,a:focus-visible,input:focus-visible,
+select:focus-visible,summary:focus-visible{
+  outline:2px solid var(--rust);
+  outline-offset:4px;
+}
+.wrap{width:min(1320px,calc(100% - 88px));margin:auto}
 .serif{
   font-family:var(--serif);
   font-weight:400;
-  line-height:1.04;
-  letter-spacing:-1.7px;
+  line-height:1.06;
+  letter-spacing:-1.8px;
 }
-em{font-weight:400;color:var(--rust)}
+em{color:var(--rust);font-weight:400}
 .eyebrow{
   font-size:11px;
-  letter-spacing:1.7px;
   font-weight:600;
+  letter-spacing:1.6px;
   text-transform:uppercase;
 }
 .button{
-  border:1px solid var(--olive);
-  background:var(--olive);
-  color:var(--paper);
   display:inline-flex;
   align-items:center;
-  justify-content:space-between;
-  gap:28px;
+  justify-content:center;
+  gap:20px;
+  background:var(--olive);
+  color:var(--paper);
+  border:1px solid var(--olive);
   padding:16px 23px;
-  font-size:13px;
-  min-height:55px;
-  transition:background .2s,transform .2s;
+  min-height:54px;
+  font-size:14px;
+  transition:.2s;
 }
 .button:hover{background:#303c29;transform:translateY(-1px)}
-.button.light{background:transparent;color:var(--ink);border-color:#bcc1b1}
+.button.light{
+  background:transparent;
+  color:var(--ink);
+  border-color:#bfc6b6;
+}
 .button.light:hover{background:var(--sage)}
-.arrow{font-size:20px;line-height:1}
 .text-button{
-  border:0;
   background:none;
+  border:0;
   padding:0;
   font-size:12px;
   text-decoration:underline;
   text-underline-offset:4px;
 }
-.icon-btn{
+.icon{
   width:44px;
   height:44px;
-  display:grid;
-  place-items:center;
   background:var(--paper);
   border:1px solid var(--line);
-  font-size:23px;
+  font-size:24px;
+  display:grid;
+  place-items:center;
 }
 .skip{
   position:fixed;
-  top:-80px;
-  left:15px;
-  padding:10px;
+  top:-70px;
   background:var(--ink);
   color:white;
+  padding:12px;
   z-index:100;
 }
-.skip:focus{top:10px}
+.skip:focus{top:0}
 .announcement{
   background:var(--olive);
   color:var(--paper);
   text-align:center;
   font-size:11px;
-  letter-spacing:1px;
-  padding:10px 20px;
-  position:relative;
+  letter-spacing:.8px;
+  padding:10px 18px;
 }
-.announcement small{
-  position:absolute;
-  right:50px;
-  top:11px;
-  font-size:10px;
-  opacity:.65;
-}
+.announcement strong{font-weight:600;margin-right:10px}
 .header{
   position:sticky;
   top:0;
   background:#f7f5eef5;
   backdrop-filter:blur(16px);
-  border-bottom:1px solid var(--line);
   z-index:20;
+  border-bottom:1px solid var(--line);
 }
-.header-inner{
-  height:86px;
+.nav{
+  height:82px;
   display:flex;
   align-items:center;
   justify-content:space-between;
@@ -135,103 +130,83 @@ em{font-weight:400;color:var(--rust)}
 }
 .logo{
   font-size:28px;
-  font-weight:500;
   letter-spacing:-1.7px;
   white-space:nowrap;
-  line-height:1;
+  font-weight:500;
 }
 .logo i{font:italic 31px var(--serif);color:var(--rust)}
 .logo b{color:var(--rust);font-weight:400}
-.nav{display:flex;gap:32px;font-size:13px}
-.nav a:hover{text-decoration:underline;text-underline-offset:6px}
-.header-right{display:flex;align-items:center;gap:30px}
-.header-right>span{font:italic 15px var(--serif);color:var(--muted)}
-.bag-btn{
+.nav-links{display:flex;gap:28px;font-size:13px}
+.nav-links a:hover{color:var(--rust)}
+.bag-button{
   background:none;
   border:0;
   display:flex;
+  gap:10px;
   align-items:center;
-  gap:9px;
-  font-size:13px;
   padding:12px 0;
+  font-size:13px;
 }
-.bag-icon{
-  width:16px;
-  height:17px;
-  border:1.3px solid currentColor;
-  display:inline-block;
-  position:relative;
-  margin-right:2px;
-}
-.bag-icon:before{
-  content:'';
-  position:absolute;
-  width:7px;
-  height:6px;
-  border:1.3px solid currentColor;
-  border-bottom:0;
-  border-radius:5px 5px 0 0;
-  top:-7px;
-  left:3px;
-}
-.count{
+.badge{
+  min-width:22px;
+  height:22px;
   border-radius:50%;
   background:var(--olive);
   color:white;
-  min-width:20px;
-  height:20px;
   display:grid;
   place-items:center;
   font-size:11px;
 }
 .breadcrumb{
+  padding:23px 0 20px;
   display:flex;
   flex-wrap:wrap;
-  gap:10px;
+  gap:12px;
   color:var(--muted);
-  padding:23px 0 20px;
   font-size:12px;
 }
-.breadcrumb span:last-child{color:var(--ink)}
 .product{
   display:grid;
-  grid-template-columns:minmax(0,1.24fr) minmax(340px,.86fr);
-  gap:clamp(40px,5.5vw,85px);
+  grid-template-columns:minmax(0,1.15fr) minmax(350px,.85fr);
+  gap:65px;
   align-items:start;
 }
-.gallery{min-width:0}
 .main-photo{
   position:relative;
-  aspect-ratio:1/1.02;
-  background:#e9e7df;
+  aspect-ratio:1/1.03;
   overflow:hidden;
+  background:#e7e6dd;
 }
-.main-photo>img{
+.main-photo img{
   width:100%;
   height:100%;
   object-fit:cover;
-  transition:transform .7s;
+  transition:transform .6s;
 }
-.main-photo:hover>img{transform:scale(1.025)}
+.main-photo:hover img{transform:scale(1.025)}
 .photo-label{
   position:absolute;
-  top:22px;
-  left:22px;
-  background:#f7f5eee8;
-  font-size:11px;
-  letter-spacing:1.2px;
-  padding:8px 11px;
-}
-.photo-counter{
-  position:absolute;
-  bottom:21px;
-  left:22px;
-  background:#f7f5eee8;
-  padding:5px 10px;
+  top:20px;
+  left:20px;
+  background:#f7f5eeeb;
+  padding:8px 12px;
   font-size:11px;
   letter-spacing:1px;
 }
-.zoom-btn{position:absolute;bottom:20px;right:20px;border:0;font-size:22px}
+.zoom-button{
+  position:absolute;
+  bottom:18px;
+  right:18px;
+  border:0;
+}
+.counter{
+  position:absolute;
+  bottom:21px;
+  left:20px;
+  background:#f7f5eeeb;
+  padding:4px 10px;
+  font-size:12px;
+}
 .thumbs{
   display:grid;
   grid-template-columns:repeat(4,1fr);
@@ -240,282 +215,340 @@ em{font-weight:400;color:var(--rust)}
 }
 .thumb{
   padding:0;
-  border:1px solid transparent;
+  border:2px solid transparent;
   opacity:.6;
-  background:#e4e3da;
-  aspect-ratio:1.35;
+  aspect-ratio:1.3;
+  background:#e3e2d9;
   overflow:hidden;
-  transition:opacity .2s;
 }
 .thumb img{width:100%;height:100%;object-fit:cover}
 .thumb:hover,.thumb[aria-pressed="true"]{opacity:1}
-.thumb[aria-pressed="true"]{
-  border-color:var(--olive);
-  outline:3px solid var(--paper);
-  outline-offset:-5px;
-}
-.photo-credit{
+.thumb[aria-pressed="true"]{border-color:var(--olive)}
+.credit{
   display:flex;
   justify-content:space-between;
   flex-wrap:wrap;
   gap:10px;
-  color:var(--muted);
   font-size:11px;
+  color:var(--muted);
   margin-top:12px;
 }
-.photo-credit button{font-size:11px;color:var(--muted)}
-.info{padding-top:5px}
 .info>.eyebrow{color:var(--rust);margin-bottom:15px}
 .info h1{
-  font-size:clamp(45px,4.3vw,65px);
+  font-size:clamp(46px,4.4vw,65px);
   letter-spacing:-2.4px;
   margin-bottom:20px;
 }
-.intro{color:var(--muted);font-size:15px;line-height:1.9;max-width:420px}
-.price-line{display:flex;align-items:baseline;gap:12px;margin-top:22px}
-.price{font-size:28px;letter-spacing:-.7px}
+.intro{
+  font-size:15px;
+  color:var(--muted);
+  line-height:1.9;
+  max-width:420px;
+}
+.price-line{
+  display:flex;
+  align-items:baseline;
+  gap:14px;
+  margin-top:20px;
+}
+.price{font-size:30px;letter-spacing:-1px}
 .price-line small{font-size:12px;color:var(--muted)}
 .ticks{
   display:flex;
   flex-wrap:wrap;
-  gap:8px 20px;
-  font-size:12px;
+  gap:10px 20px;
+  padding:15px 0 23px;
   border-bottom:1px solid var(--line);
-  padding:17px 0 22px;
+  font-size:12px;
 }
-.ticks span:before{content:'✓';margin-right:7px}
-.options{
+.ticks span:before{content:'✓';margin-right:8px}
+.offer{
+  margin:23px 0;
+  background:#eceee4;
+  border:1px solid #bec7b2;
+  padding:20px;
+  position:relative;
+}
+.offer-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+.offer h2{
+  font:29px/1.15 var(--serif);
+  letter-spacing:-.5px;
+}
+.offer-tag{
+  font-size:10px;
+  letter-spacing:1px;
+  background:var(--olive);
+  color:white;
+  padding:5px 8px;
+  white-space:nowrap;
+}
+.offer>p{font-size:13px;color:var(--muted);margin-top:9px}
+.offer-total{font-size:12px!important;color:var(--olive)!important}
+.variant-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+  margin-top:19px;
+}
+.variant-row label{font-size:12px;font-weight:500}
+.variant-row label>span{display:block;margin-bottom:8px}
+.variant-row select{
+  width:100%;
+  background:var(--paper);
+  border:1px solid #c7cebd;
+  padding:11px 30px 11px 12px;
+  font-size:13px;
+  min-height:46px;
+  appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%2346513b' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 12px center;
+}
+.free{color:var(--rust);font-size:11px;margin-left:5px}
+.color-key{
+  display:flex;
+  gap:17px;
+  font-size:11px;
+  color:var(--muted);
+  margin-top:14px;
+}
+.color-key span{display:flex;align-items:center;gap:7px}
+.dot{
+  width:13px;
+  height:13px;
+  border-radius:50%;
+  background:#292c29;
+  border:1px solid #555;
+}
+.dot.tan{
+  background:linear-gradient(120deg,#292c29 60%,#a97b56 61%);
+}
+.photo-note{font-size:11px!important}
+.purchase-top{
   display:flex;
   justify-content:space-between;
-  align-items:center;
   gap:15px;
-  margin:21px 0 11px;
   font-size:12px;
+  margin-bottom:10px;
 }
-.options strong{font-size:12px;letter-spacing:.7px;font-weight:600}
-.options strong span{
-  font-weight:400;
-  letter-spacing:0;
-  color:var(--muted);
-  margin-left:6px;
-}
-.swatch{
-  display:inline-flex;
+.purchase{display:flex;gap:10px}
+.quantity{
+  display:flex;
   align-items:center;
-  gap:10px;
-  border:1px solid var(--olive);
-  padding:10px 14px;
-  font-size:12px;
+  border:1px solid #c5ccba;
+  flex-shrink:0;
 }
-.dot{
-  width:15px;
-  height:15px;
-  border-radius:50%;
-  background:linear-gradient(115deg,#343833 65%,#a57a55 66%);
-}
-.buy{display:flex;gap:11px;margin-top:23px}
-.qty{display:flex;border:1px solid #c9cdbf;align-items:center;flex-shrink:0}
-.qty button{
-  border:0;
-  background:none;
-  width:40px;
+.quantity button{
+  width:38px;
   height:54px;
-  font-size:18px;
-}
-.qty input{
-  background:none;
   border:0;
-  width:27px;
+  background:none;
+  font-size:20px;
+}
+.quantity input{
+  width:25px;
+  padding:0;
   text-align:center;
-  font-size:13px;
+  border:0;
+  background:none;
   appearance:textfield;
   -moz-appearance:textfield;
-  padding:0;
+  font-size:13px;
 }
-.qty input::-webkit-inner-spin-button,
-.qty input::-webkit-outer-spin-button{appearance:none;margin:0}
-.buy>.button{flex:1}
-.preview-note{text-align:center;font-size:12px;color:var(--muted);margin-top:10px}
+.quantity input::-webkit-inner-spin-button,
+.quantity input::-webkit-outer-spin-button{
+  appearance:none;
+  margin:0;
+}
+.purchase>.button{flex:1}
+.preview{
+  font-size:11px;
+  text-align:center;
+  color:var(--muted);
+  margin-top:11px;
+}
 .trust{
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:20px;
+  gap:18px;
+  padding:22px 0;
   border-block:1px solid var(--line);
-  padding:21px 0;
-  margin-top:23px;
+  margin-top:22px;
 }
-.trust-item{display:grid;grid-template-columns:24px 1fr;gap:9px}
-.trust-icon{font-size:24px;line-height:1.2;font-family:Georgia}
-.trust strong{display:block;font-size:13px;font-weight:500}
-.trust small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+.trust strong{font-size:13px;font-weight:500;display:block}
+.trust small{
+  display:block;
+  color:var(--muted);
+  font-size:12px;
+  margin-top:3px;
+}
 details{border-bottom:1px solid var(--line)}
 summary{
-  padding:18px 0;
-  font-size:14px;
+  list-style:none;
+  cursor:pointer;
   display:flex;
   justify-content:space-between;
   gap:20px;
-  cursor:pointer;
-  list-style:none;
+  font-size:14px;
   font-weight:500;
+  padding:19px 0;
 }
 summary::-webkit-details-marker{display:none}
-summary:after{content:'+';font-weight:400;font-size:19px;color:var(--muted)}
+summary:after{content:'+';font-size:20px;color:var(--muted)}
 details[open] summary:after{content:'−'}
-.answer{font-size:14px;color:var(--muted);padding-bottom:20px;line-height:1.9}
-.answer p+p{margin-top:10px}
+.answer{
+  font-size:14px;
+  color:var(--muted);
+  line-height:1.9;
+  padding-bottom:20px;
+}
+.answer p+p{margin-top:12px}
 .section-nav{
-  border-block:1px solid var(--line);
-  margin-top:50px;
-  padding:18px 0;
   display:flex;
-  gap:35px;
   justify-content:center;
+  gap:35px;
+  border-block:1px solid var(--line);
+  padding:18px 0;
+  margin-top:50px;
   font-size:12px;
   color:var(--muted);
 }
-.intro-section{
-  display:grid;
-  grid-template-columns:1.1fr 1fr;
+.section{padding:75px 0}
+.section-heading{
+  display:flex;
   align-items:end;
-  gap:80px;
-  padding:78px 0 48px;
+  justify-content:space-between;
+  gap:45px;
+  margin-bottom:35px;
 }
-.intro-section h2{font-size:54px;margin-top:15px}
-.intro-section>p{
+.section-heading h2{font-size:51px;margin-top:16px}
+.section-heading>p{
   font-size:15px;
   color:var(--muted);
+  max-width:410px;
   line-height:1.9;
-  max-width:430px;
-  margin-bottom:5px;
 }
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;padding-bottom:78px}
-.feature{padding-top:20px;border-top:1px solid var(--line)}
-.feature-top{display:flex;justify-content:space-between;align-items:center}
-.feature-top>span{font:italic 19px var(--serif);color:var(--rust)}
-.line-icon{font-size:26px;line-height:1;font-family:Georgia;color:var(--olive)}
-.feature h3{font:28px/1.2 var(--serif);letter-spacing:-.6px;margin:25px 0 13px}
-.feature p{font-size:15px;color:var(--muted);line-height:1.9;max-width:335px}
+.features{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:32px;
+}
+.feature{padding-top:24px;border-top:1px solid var(--line)}
+.feature h3{
+  font:28px/1.2 var(--serif);
+  margin-bottom:15px;
+  letter-spacing:-.5px;
+}
+.feature p{font-size:15px;line-height:1.9;color:var(--muted)}
 .editorial{
   display:grid;
   grid-template-columns:1.05fr 1fr;
   background:var(--olive);
   color:var(--paper);
 }
-.editorial-photo{position:relative;min-height:600px;overflow:hidden}
-.editorial-photo img{position:absolute;width:100%;height:100%;object-fit:cover}
-.editorial-photo>span{
+.editorial-photo{position:relative;min-height:570px}
+.editorial-photo img{
+  width:100%;
+  height:100%;
   position:absolute;
-  bottom:24px;
-  left:30px;
-  color:white;
-  font-size:11px;
-  letter-spacing:1.4px;
-  text-shadow:0 1px 6px #0008;
+  object-fit:cover;
 }
 .editorial-copy{
-  padding:65px clamp(35px,6vw,95px);
+  padding:65px clamp(35px,6vw,85px);
   display:flex;
   flex-direction:column;
   justify-content:center;
 }
-.editorial-copy>.eyebrow{color:#c6ccba}
-.editorial-copy h2{font-size:61px;margin:23px 0}
+.editorial-copy .eyebrow{color:#ccd2c1}
+.editorial-copy h2{font-size:59px;margin:22px 0}
 .editorial-copy em{color:#ddbf96}
-.editorial-copy>p:not(.eyebrow){max-width:350px;color:#d2d7c8;font-size:15px;line-height:1.9}
-.editorial-copy a{
-  display:flex;
-  align-items:center;
-  gap:28px;
-  width:fit-content;
-  margin-top:27px;
-  font-size:13px;
-  border-bottom:1px solid #c6ccba;
-  padding-bottom:4px;
+.editorial-copy>p:not(.eyebrow){
+  font-size:15px;
+  line-height:1.9;
+  color:#d2d7c8;
+  max-width:370px;
 }
-.how{padding:80px 0}
-.section-heading{
+.steps{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:32px;
+}
+.step{border-top:1px solid var(--line);padding-top:23px}
+.step h3{font-size:16px;font-weight:500;margin-bottom:12px}
+.step p{font-size:15px;line-height:1.9;color:var(--muted)}
+.safety{
+  padding:18px 22px;
+  background:var(--sage);
+  font-size:13px;
+  color:#64705a;
+  margin-top:30px;
+}
+.fit-banner{background:#e9e8de;padding:45px 0}
+.fit-inner{
   display:flex;
   justify-content:space-between;
-  align-items:end;
-  gap:35px;
-  margin-bottom:35px;
+  align-items:center;
+  gap:40px;
 }
-.section-heading h2{font-size:49px;margin-top:14px}
-.section-heading>p{font-size:15px;color:var(--muted);line-height:1.85;max-width:320px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:35px}
-.step{
+.fit-inner h2{font-size:40px;margin-top:13px}
+.fit-inner>p{
+  font-size:15px;
+  color:var(--muted);
+  max-width:390px;
+}
+.fit-inner .button{white-space:nowrap}
+.faq{
   display:grid;
-  grid-template-columns:32px 1fr;
-  gap:17px;
-  border-top:1px solid var(--line);
-  padding-top:22px;
+  grid-template-columns:.8fr 1fr;
+  gap:90px;
 }
-.step>span{font:italic 24px var(--serif);color:var(--rust)}
-.step h3{font-size:15px;font-weight:500;margin:3px 0 10px}
-.step p{font-size:15px;color:var(--muted);line-height:1.85}
-.safety{
-  background:var(--sage);
-  margin-top:33px;
-  padding:16px 20px;
-  display:flex;
-  align-items:start;
-  gap:12px;
-  font-size:13px;
-  color:#65705b;
-}
-.safety>span{font-size:19px;line-height:1.5}
-.fit-banner{background:#e9e8de;padding:56px 0}
-.fit-inner{display:grid;grid-template-columns:.85fr 1.1fr auto;gap:45px;align-items:center}
-.fit-inner h2{font-size:39px;margin-top:13px}
-.fit-inner>p{font-size:15px;color:var(--muted);line-height:1.85;max-width:420px}
-.fit-inner .button{white-space:nowrap;font-size:13px;min-height:50px}
-.faq{padding:80px 0 88px;display:grid;grid-template-columns:.85fr 1fr;gap:100px}
-.faq h2{font-size:52px;margin:18px 0 22px}
-.faq-intro{font-size:15px;line-height:1.9;color:var(--muted);max-width:285px}
+.faq h2{font-size:51px;margin:18px 0 20px}
+.faq-intro{font-size:15px;color:var(--muted);max-width:290px}
 .questions{border-top:1px solid var(--line)}
-.questions summary{font-size:14px;padding-block:21px}
-.closing{background:#e5e8dd;text-align:center;padding:65px 20px}
-.closing .eyebrow{letter-spacing:1.6px}
-.closing h2{font-size:66px;margin:20px 0 28px}
-.closing .button{font-size:13px;gap:38px}
-.footer{padding:52px 0 25px}
-.footer-top{display:grid;grid-template-columns:1fr auto auto;gap:75px}
-.footer-brand p{font-size:12px;line-height:1.9;color:var(--muted);margin-top:20px}
-.footer-links strong{font-size:11px;letter-spacing:1px;display:block;margin-bottom:15px;font-weight:600}
-.footer-links a,.footer-links button{display:block;font-size:12px;color:var(--muted);margin-top:8px}
-.footer-links button{padding:0;background:none;border:0;text-align:left}
-.footer-links a:hover,.footer-links button:hover{color:var(--rust)}
+.footer{padding:45px 0 25px;border-top:1px solid var(--line)}
+.footer-top{
+  display:grid;
+  grid-template-columns:1fr auto auto;
+  gap:65px;
+}
+.footer-brand p{
+  font-size:12px;
+  color:var(--muted);
+  margin-top:18px;
+}
+.footer-links strong{
+  display:block;
+  font-size:11px;
+  letter-spacing:1px;
+  margin-bottom:15px;
+}
+.footer-links a,.footer-links button{
+  display:block;
+  margin-top:10px;
+  font-size:12px;
+  color:var(--muted);
+  background:none;
+  border:0;
+  padding:0;
+  text-align:left;
+}
 .footer-bottom{
   display:flex;
   justify-content:space-between;
   gap:30px;
   border-top:1px solid var(--line);
-  padding-top:22px;
-  margin-top:40px;
-  font-size:12px;
+  padding-top:20px;
+  margin-top:35px;
+  font-size:11px;
   color:var(--muted);
 }
-.footer-bottom p:last-child{max-width:440px;text-align:right}
-.sticky-buy{display:none}
-.toast{
-  position:fixed;
-  bottom:25px;
-  left:50%;
-  transform:translate(-50%,15px);
-  opacity:0;
-  pointer-events:none;
-  background:var(--ink);
-  color:white;
-  padding:11px 20px;
-  font-size:12px;
-  z-index:100;
-  transition:.2s;
-  text-align:center;
-  width:max-content;
-  max-width:calc(100% - 32px);
-}
-.toast.show{opacity:1;transform:translate(-50%,0)}
+.footer-bottom p:last-child{max-width:470px;text-align:right}
+.mobile-buy{display:none}
 dialog{
   border:0;
   background:var(--paper);
@@ -523,234 +556,299 @@ dialog{
   padding:0;
   max-height:90dvh;
 }
-dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
-.modal{width:min(570px,calc(100% - 32px));padding:32px 35px}
-.modal-top{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:23px}
-.modal-top h2{font-size:34px}
-.modal-top .icon-btn{flex-shrink:0}
-.modal>.eyebrow{color:var(--rust);margin-bottom:10px}
+dialog::backdrop{
+  background:#202b2275;
+  backdrop-filter:blur(5px);
+}
+.modal{width:min(570px,calc(100% - 32px));padding:30px}
+.modal-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  margin-bottom:22px;
+}
+.modal-head h2{font-size:34px}
+.modal-head .icon{flex-shrink:0}
 .modal>p{font-size:14px;color:var(--muted);line-height:1.9}
-.modal-note{padding:16px;background:var(--sage);font-size:12px;color:#65705b;margin-top:22px;line-height:1.85}
-.fit-checks{margin-top:20px}
-.fit-checks label{
+.note{
+  padding:16px;
+  background:var(--sage);
+  font-size:12px;
+  color:#65705b;
+  line-height:1.85;
+  margin-top:20px;
+}
+.checklist{margin-top:17px}
+.checklist label{
   display:flex;
   align-items:start;
   gap:12px;
-  font-size:14px;
   padding:14px 0;
   border-bottom:1px solid var(--line);
+  font-size:14px;
   cursor:pointer;
 }
-.fit-checks input{accent-color:var(--olive);width:17px;height:17px;flex-shrink:0;margin:5px 0 0}
-.fit-checks strong{font-weight:500;display:block}
-.fit-checks small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
-.fit-status{font-size:12px!important;color:var(--olive)!important;margin-top:15px}
-.source-link{display:inline-block;text-decoration:underline;text-underline-offset:4px;margin-top:22px;font-size:13px}
+.checklist input{
+  width:17px;
+  height:17px;
+  flex-shrink:0;
+  accent-color:var(--olive);
+  margin-top:5px;
+}
+.checklist small{
+  display:block;
+  font-size:12px;
+  color:var(--muted);
+  margin-top:3px;
+}
+.fit-status{
+  font-size:12px!important;
+  color:var(--olive)!important;
+  margin-top:15px;
+}
 .cart{
-  position:fixed;
   margin:0 0 0 auto;
   height:100dvh;
   max-height:100dvh;
-  width:min(470px,100%);
-  padding:29px;
+  width:min(490px,100%);
+  padding:28px;
   flex-direction:column;
 }
 .cart[open]{display:flex}
-.cart .modal-top{border-bottom:1px solid var(--line);padding-bottom:23px;margin-bottom:0}
-.cart .modal-top h2{font-size:38px}
-.cart-content{flex:1;overflow:auto;padding:27px 0}
-.cart-row{display:grid;grid-template-columns:100px 1fr;gap:20px}
-.cart-row>img{width:100px;height:118px;object-fit:cover}
-.cart-row h3{font:23px/1.1 var(--serif);letter-spacing:-.5px;margin-bottom:8px}
-.cart-row p{font-size:12px;color:var(--muted)}
-.cart-unit-price{font-size:14px;display:block;margin-top:8px}
-.cart-row-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:13px}
-.cart-row .qty button{height:40px;width:35px;font-size:16px}
-.cart-row .qty input{width:22px;font-size:12px}
-.cart-row .text-button{font-size:12px;color:var(--muted)}
-.cart-bottom{border-top:1px solid var(--line);padding-top:20px}
-.subtotal{display:flex;justify-content:space-between;font-size:16px;margin-bottom:8px}
-.cart-bottom p{font-size:12px;line-height:1.85;color:var(--muted)}
-.cart-bottom>.button{width:100%;margin-top:18px}
-.cart-bottom>.light{min-height:44px;margin-top:9px;font-size:13px;justify-content:center}
-.cart-bottom .modal-note{margin-top:13px}
-.empty{text-align:center;padding:45px 15px}
-.empty h3{font:30px/1.15 var(--serif);margin-bottom:14px}
+.cart .modal-head{
+  border-bottom:1px solid var(--line);
+  padding-bottom:22px;
+  margin-bottom:0;
+}
+.cart-items{flex:1;overflow:auto;padding:24px 0}
+.cart-card{
+  padding-bottom:23px;
+  border-bottom:1px solid var(--line);
+  margin-bottom:23px;
+}
+.cart-product{
+  display:grid;
+  grid-template-columns:87px 1fr;
+  gap:17px;
+}
+.cart-product img{width:87px;height:110px;object-fit:cover}
+.cart-product h3{font:24px/1.15 var(--serif);margin-bottom:8px}
+.cart-product p{font-size:12px;color:var(--muted);margin-top:4px}
+.cart-product .free-label{color:var(--rust)}
+.cart-price{
+  font-size:14px!important;
+  margin-top:10px!important;
+  color:var(--ink)!important;
+}
+.cart-controls{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:17px;
+}
+.cart-controls .quantity button{width:36px;height:40px;font-size:17px}
+.cart-controls .quantity input{width:25px}
+.cart-footer{padding-top:18px;border-top:1px solid var(--line)}
+.total-row{display:flex;justify-content:space-between;font-size:16px}
+.saving-row{
+  display:flex;
+  justify-content:space-between;
+  font-size:12px;
+  color:var(--rust);
+  margin:8px 0;
+}
+.cart-footer>p{font-size:12px;color:var(--muted)}
+.cart-footer>.button{width:100%;margin-top:15px}
+.cart-footer>.light{margin-top:9px;min-height:44px}
+.empty{text-align:center;padding:45px 0}
+.empty h3{font:30px/1.2 var(--serif);margin-bottom:16px}
 .empty p{font-size:14px;color:var(--muted)}
-.empty .button{margin-top:25px;font-size:13px}
-.zoom{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;padding:23px;overflow:hidden}
-.zoom-top{height:45px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
-.zoom-stage{height:calc(100% - 95px);position:relative;display:grid;place-items:center}
+.empty .button{margin-top:25px}
+.zoom{
+  width:100vw;
+  max-width:100vw;
+  height:100dvh;
+  max-height:100dvh;
+  padding:20px;
+  overflow:hidden;
+}
+.zoom-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  height:46px;
+  font-size:13px;
+}
+.zoom-stage{
+  height:calc(100% - 95px);
+  position:relative;
+  display:grid;
+  place-items:center;
+}
 .zoom-stage img{width:100%;height:100%;object-fit:contain}
-.zoom-stage button{position:absolute;top:50%;transform:translateY(-50%)}
+.zoom-stage button{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+}
 .zoom-stage button:first-of-type{left:0}
 .zoom-stage button:last-of-type{right:0}
-.zoom-caption{text-align:center;font-size:12px;color:var(--muted);padding-top:14px}
-
-@media(min-width:1600px){
-  .main-photo{aspect-ratio:1.05}
+.zoom>p{
+  text-align:center;
+  font-size:11px;
+  color:var(--muted);
+  padding-top:12px;
 }
+.toast{
+  position:fixed;
+  bottom:25px;
+  left:50%;
+  transform:translate(-50%,15px);
+  opacity:0;
+  pointer-events:none;
+  z-index:100;
+  background:var(--ink);
+  color:white;
+  padding:12px 20px;
+  font-size:12px;
+  transition:.2s;
+  width:max-content;
+  max-width:calc(100% - 32px);
+  text-align:center;
+}
+.toast.visible{opacity:1;transform:translate(-50%,0)}
+
 @media(max-width:1100px){
-  .wrap{width:calc(100% - 64px)}
-  .header-right>span{display:none}
-  .header-inner{height:76px}
-  .nav{gap:23px}
-  .product{grid-template-columns:1.05fr .95fr;gap:35px}
+  .wrap{width:calc(100% - 58px)}
+  .product{gap:32px;grid-template-columns:1fr 1fr}
   .info h1{font-size:48px}
-  .buy{gap:8px}
-  .buy .button{padding-inline:16px}
-  .qty button{width:35px}
-  .qty input{width:24px}
-  .trust{gap:12px}
-  .intro-section{gap:45px}
-  .intro-section h2{font-size:46px}
+  .offer{padding:17px}
+  .offer h2{font-size:25px}
+  .offer-head{gap:8px}
+  .variant-row{gap:10px}
+  .quantity button{width:32px}
+  .purchase .button{padding-inline:15px}
   .editorial-photo{min-height:520px}
-  .editorial-copy{padding:50px 40px}
-  .editorial-copy h2{font-size:51px}
-  .fit-inner{grid-template-columns:.9fr 1fr;gap:28px}
-  .fit-inner .button{grid-column:2;justify-self:start;margin-top:-13px}
-  .faq{gap:65px}
-  .footer-top{gap:45px}
+  .editorial-copy{padding:45px 36px}
+  .editorial-copy h2{font-size:50px}
+  .fit-inner{flex-wrap:wrap}
+  .fit-inner>p{max-width:350px}
+  .faq{gap:50px}
 }
 @media(max-width:760px){
-  html{scroll-padding-top:90px}
   .wrap{width:calc(100% - 36px)}
-  .announcement{font-size:10px;padding:9px 14px}
-  .announcement small{display:none}
-  .header-inner{height:69px;gap:14px}
+  .announcement{font-size:10px}
+  .nav{height:68px}
   .logo{font-size:24px}
   .logo i{font-size:28px}
-  .nav{display:none}
-  .breadcrumb{padding:17px 0 14px;font-size:11px;gap:8px}
-  .product{grid-template-columns:1fr;gap:29px}
+  .nav-links{display:none}
+  .breadcrumb{font-size:11px;padding:17px 0}
+  .product{grid-template-columns:1fr;gap:28px}
   .main-photo{aspect-ratio:1.07}
-  .photo-label{top:16px;left:16px;font-size:10px;padding:7px 9px}
-  .photo-counter{bottom:16px;left:16px}
-  .zoom-btn{bottom:15px;right:15px}
-  .thumbs{gap:8px;margin-top:9px}
-  .info{padding:0}
-  .info>.eyebrow{margin-bottom:13px}
-  .info h1{font-size:49px;letter-spacing:-2px;margin-bottom:17px}
+  .photo-label{top:15px;left:15px;font-size:10px}
+  .thumbs{gap:8px}
+  .info h1{font-size:50px}
   .info h1 br{display:none}
-  .intro{max-width:96%}
-  .price-line{margin-top:17px}
-  .price{font-size:27px}
-  .ticks{padding-bottom:18px}
-  .options{margin-top:19px}
-  .buy{margin-top:20px}
-  .buy .button{padding-inline:23px}
-  .qty button{width:40px}
-  .qty input{width:25px}
-  .trust{margin-top:21px;gap:18px}
-  .section-nav{margin-top:35px;gap:22px;padding:15px 0}
-  .intro-section{grid-template-columns:1fr;gap:23px;padding:51px 0 34px}
-  .intro-section h2{font-size:43px;margin-top:14px}
-  .intro-section>p{max-width:96%}
-  .features{grid-template-columns:1fr;gap:27px;padding-bottom:49px}
-  .feature{display:grid;grid-template-columns:46px 1fr;gap:0 17px;padding-top:22px}
-  .feature-top{grid-row:span 2;flex-direction:column;align-items:start;justify-content:start;gap:21px}
-  .feature-top>span{font-size:17px}
-  .line-icon{font-size:23px}
-  .feature h3{font-size:27px;margin:0 0 11px}
-  .feature p{max-width:none}
+  .info>.eyebrow{margin-bottom:13px}
+  .intro{max-width:none}
+  .offer{padding:18px}
+  .offer h2{font-size:27px}
+  .variant-row{gap:12px}
+  .variant-row select{font-size:13px}
+  .quantity button{width:38px}
+  .purchase .button{padding-inline:20px}
+  .section-nav{gap:24px;font-size:11px;margin-top:35px}
+  .section{padding:50px 0}
+  .section-heading{display:block;margin-bottom:30px}
+  .section-heading h2{font-size:43px}
+  .section-heading>p{margin-top:22px;max-width:none}
+  .features,.steps{grid-template-columns:1fr;gap:28px}
+  .feature h3{font-size:27px}
   .editorial{grid-template-columns:1fr}
-  .editorial-photo{min-height:0;aspect-ratio:1.05}
-  .editorial-photo>span{left:20px;bottom:20px;font-size:10px}
-  .editorial-copy{padding:44px 27px 50px}
-  .editorial-copy h2{font-size:51px;margin:20px 0}
+  .editorial-photo{min-height:0;aspect-ratio:1.06}
+  .editorial-copy{padding:43px 26px 48px}
+  .editorial-copy h2{font-size:51px}
   .editorial-copy>p:not(.eyebrow){max-width:none}
-  .how{padding:51px 0}
-  .section-heading{display:block;margin-bottom:29px}
-  .section-heading h2{font-size:42px;margin-top:13px}
-  .section-heading>p{margin-top:19px;max-width:95%}
-  .steps{grid-template-columns:1fr;gap:23px}
-  .step{grid-template-columns:32px 1fr;gap:13px;padding-top:19px}
-  .safety{padding:15px;margin-top:27px}
-  .fit-banner{padding:43px 0}
-  .fit-inner{grid-template-columns:1fr;gap:23px}
+  .fit-inner{display:block}
   .fit-inner h2{font-size:39px}
-  .fit-inner .button{grid-column:auto;justify-self:start;margin-top:0}
-  .faq{grid-template-columns:1fr;gap:29px;padding:51px 0 56px}
-  .faq h2{font-size:44px;margin:15px 0 17px}
+  .fit-inner>p{max-width:none;margin:23px 0}
+  .faq{grid-template-columns:1fr;gap:30px}
+  .faq h2{font-size:43px}
   .faq h2 br{display:none}
-  .faq-intro{max-width:95%}
-  .questions summary{padding-block:18px}
-  .closing{padding:47px 18px}
-  .closing h2{font-size:53px;margin:17px 0 25px}
-  .footer{padding:42px 0 110px}
-  .footer-top{grid-template-columns:1fr 1fr;gap:32px 25px}
+  .faq-intro{max-width:none}
+  .footer{padding-bottom:115px}
+  .footer-top{grid-template-columns:1fr 1fr;gap:30px}
   .footer-brand{grid-column:1/-1}
-  .footer-brand p{margin-top:15px}
-  .footer-bottom{display:block;margin-top:31px;padding-top:20px}
-  .footer-bottom p:last-child{text-align:left;max-width:350px;margin-top:10px}
-  .sticky-buy{
+  .footer-bottom{display:block}
+  .footer-bottom p:last-child{text-align:left;margin-top:12px}
+  .mobile-buy{
     display:flex;
     position:fixed;
-    left:0;right:0;bottom:0;
+    bottom:0;left:0;right:0;
     z-index:19;
     align-items:center;
     justify-content:space-between;
-    gap:10px;
+    gap:12px;
     padding:11px 18px max(11px,env(safe-area-inset-bottom));
     background:#f7f5eef5;
     backdrop-filter:blur(14px);
     border-top:1px solid var(--line);
     transform:translateY(110%);
-    transition:transform .25s;
+    transition:.25s;
   }
-  .sticky-buy.visible{transform:translateY(0)}
-  .sticky-buy strong{display:block;font:17px/1.2 var(--serif);letter-spacing:-.4px}
-  .sticky-buy small{font-size:11px;color:var(--muted)}
-  .sticky-buy .button{min-height:44px;padding:10px 17px;font-size:12px;gap:18px}
-  .toast{bottom:85px}
-  .modal{padding:26px 23px}
-  .modal-top h2{font-size:31px}
+  .mobile-buy.visible{transform:translateY(0)}
+  .mobile-buy strong{display:block;font:19px/1.2 var(--serif)}
+  .mobile-buy small{font-size:11px;color:var(--muted)}
+  .mobile-buy .button{
+    min-height:44px;
+    padding:10px 17px;
+    font-size:12px;
+  }
   .cart{padding:23px}
-  .cart-row{grid-template-columns:90px 1fr;gap:17px}
-  .cart-row>img{width:90px;height:110px}
-  .zoom{padding:18px}
-  .zoom-top{font-size:12px}
-  .zoom-caption{font-size:11px}
+  .modal{padding:25px 22px}
+  .modal-head h2{font-size:30px}
+  .toast{bottom:85px}
+  .zoom-head{font-size:11px}
+  .zoom{padding:16px}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *,*:before,*:after{transition:none!important;animation:none!important}
+  *{transition:none!important}
 }
 </style>
 </head>
 
 <body>
+
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="announcement">
-  GOOD COMPANY. OPEN WINDOWS. THE LONG WAY HOME.
-  <small>STORE DESIGN PREVIEW</small>
+  <strong>BUY ONE, GET ONE FREE</strong>
+  Two extenders. Your choice of colors. $44.99 per pair.
 </div>
 
 <header class="header">
-  <div class="wrap header-inner">
-    <a href="#" class="logo" aria-label="Wag and Wonder home">
+  <div class="wrap nav">
+    <a class="logo" href="#" aria-label="Wag and Wonder home">
       Wag <i>&amp;</i> Wonder<b>.</b>
     </a>
 
-    <nav class="nav" aria-label="Main navigation">
+    <nav class="nav-links" aria-label="Main navigation">
       <a href="#product">The extender</a>
       <a href="#details">The little details</a>
       <a href="#faq">Good to know</a>
     </nav>
 
-    <div class="header-right">
-      <span>A little more play.</span>
-      <button
-        class="bag-btn"
-        data-open="cart"
-        aria-label="Open shopping bag, 0 items"
-        aria-haspopup="dialog"
-      >
-        <span class="bag-icon" aria-hidden="true"></span>
-        Bag <span class="count" id="count">0</span>
-      </button>
-    </div>
+    <button
+      class="bag-button"
+      data-open="cart"
+      aria-label="Open bag, 0 items"
+      aria-haspopup="dialog"
+    >
+      Bag <span class="badge" id="bag-count">0</span>
+    </button>
   </div>
 </header>
 
@@ -769,25 +867,27 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
     id="product"
     aria-labelledby="product-title"
   >
-    <div class="gallery">
+    <div>
       <figure class="main-photo">
         <img
           id="main-photo"
           src="https://owleys.com/wp-content/uploads/2022/08/Travel-Buddy-Mk.-II-Hard-Bottom-Dog-Car-Hammock-Featured.webp"
-          alt="Golden retriever resting in a hard-bottom back-seat car hammock"
+          alt="Golden retriever resting in a Black and Tan dog back-seat extender"
           width="1024"
           height="1024"
           fetchpriority="high"
         >
 
-        <span class="photo-label">FOR YOUR FAVORITE PASSENGER</span>
+        <span class="photo-label">
+          FOR YOUR FAVORITE PASSENGER
+        </span>
 
-        <span class="photo-counter">
+        <span class="counter">
           <span id="photo-index">01</span> / 04
         </span>
 
         <button
-          class="icon-btn zoom-btn"
+          class="icon zoom-button"
           data-open="zoom"
           aria-label="Enlarge product photo"
         >⤢</button>
@@ -796,13 +896,13 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
       <div
         class="thumbs"
         role="group"
-        aria-label="Choose a product photo"
+        aria-label="Product photos"
       >
         <button
           class="thumb"
           data-photo="0"
+          aria-label="Photo 1: Dog in extender"
           aria-pressed="true"
-          aria-label="Photo 1: Your favorite passenger"
         >
           <img data-img="0" alt="">
         </button>
@@ -810,8 +910,8 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
         <button
           class="thumb"
           data-photo="1"
+          aria-label="Photo 2: Installed extender"
           aria-pressed="false"
-          aria-label="Photo 2: Installed in the car"
         >
           <img data-img="1" alt="">
         </button>
@@ -819,8 +919,8 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
         <button
           class="thumb"
           data-photo="2"
+          aria-label="Photo 3: Hardware detail"
           aria-pressed="false"
-          aria-label="Photo 3: The hardware details"
         >
           <img data-img="2" alt="">
         </button>
@@ -828,17 +928,20 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
         <button
           class="thumb"
           data-photo="3"
+          aria-label="Photo 4: Fabric detail"
           aria-pressed="false"
-          aria-label="Photo 4: A closer look at the fabric"
         >
           <img data-img="3" alt="">
         </button>
       </div>
 
-      <div class="photo-credit">
-        <span>Reference photography: Owleys Travel Buddy Mk. II</span>
+      <div class="credit">
+        <span>
+          Reference photos show the Owleys Black &amp; Tan model.
+        </span>
+
         <button class="text-button" data-open="credits">
-          About these photos ↗
+          Photo information
         </button>
       </div>
     </div>
@@ -852,14 +955,14 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
       </h1>
 
       <p class="intro">
-        For the one who always wants to come. A hard-bottom platform
-        and protective seat cover that makes a little more room for
-        your next adventure together.
+        For the one who always wants to come. A hard-bottom
+        platform and protective cover that makes a little more
+        room for your next adventure together.
       </p>
 
       <div class="price-line">
-        <span class="price">$109.00</span>
-        <small>USD · Preview price</small>
+        <span class="price">$44.99</span>
+        <small>USD · Buy one, get one free</small>
       </div>
 
       <div class="ticks">
@@ -867,22 +970,67 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
         <span>Protective seat coverage</span>
       </div>
 
-      <div class="options">
-        <strong>COLOR <span>Charcoal</span></strong>
+      <!-- Buy one, get one free offer -->
+      <div class="offer">
+        <div class="offer-head">
+          <h2>One for you. One on us.</h2>
+          <span class="offer-tag">BUY 1 · GET 1 FREE</span>
+        </div>
+
+        <p>
+          Get two extenders for $44.99 total. Keep a second car
+          ready, or share one with your favorite dog person.
+        </p>
+
+        <div class="variant-row">
+          <label for="paid-color">
+            <span>Your first extender</span>
+
+            <select id="paid-color">
+              <option value="Black & Tan">Black &amp; Tan</option>
+              <option value="Black">Black</option>
+            </select>
+          </label>
+
+          <label for="free-color">
+            <span>Your second <b class="free">FREE</b></span>
+
+            <select id="free-color">
+              <option value="Black & Tan">Black &amp; Tan</option>
+              <option value="Black">Black</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="color-key">
+          <span><i class="dot tan"></i>Black &amp; Tan</span>
+          <span><i class="dot"></i>Black</span>
+        </div>
+
+        <p class="offer-total" id="selection-summary">
+          1 × Black &amp; Tan + 1 × Black &amp; Tan free.
+        </p>
+
+        <p class="photo-note">
+          Color options are preview selections pending supplier
+          confirmation. Black-only photography is not yet available.
+        </p>
+      </div>
+
+      <div class="purchase-top">
+        <span>Number of pairs</span>
+
         <button class="text-button" data-open="fit">
-          Will it fit my car? ↗
+          Will it fit my car?
         </button>
       </div>
 
-      <div class="swatch">
-        <span class="dot"></span>
-        Charcoal
-        <span style="margin-left:8px">✓</span>
-      </div>
+      <div class="purchase" id="purchase">
+        <div class="quantity">
+          <button id="minus" aria-label="Decrease pair quantity">
+            −
+          </button>
 
-      <div class="buy" id="buy">
-        <div class="qty">
-          <button id="minus" aria-label="Decrease quantity">−</button>
           <input
             id="quantity"
             type="number"
@@ -890,171 +1038,149 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
             max="10"
             value="1"
             inputmode="numeric"
-            aria-label="Quantity"
+            aria-label="Number of buy one get one free pairs"
           >
-          <button id="plus" aria-label="Increase quantity">+</button>
+
+          <button id="plus" aria-label="Increase pair quantity">
+            +
+          </button>
         </div>
 
         <button class="button" id="add">
-          <span>Add to bag</span>
-          <span class="arrow">→</span>
+          Add 2 to bag — $44.99
         </button>
       </div>
 
-      <p class="preview-note">
-        Store preview · No payment or order will be submitted.
+      <p class="preview">
+        Store preview · Offer applies automatically in the demo bag.<br>
+        No order or payment is submitted.
       </p>
 
       <div class="trust">
-        <div class="trust-item">
-          <span class="trust-icon" aria-hidden="true">⌑</span>
-          <div>
-            <strong>A good fit comes first.</strong>
-            <small>Check your space before ordering.</small>
-          </div>
+        <div>
+          <strong>A good fit comes first.</strong>
+          <small>Check your space before ordering.</small>
         </div>
 
-        <div class="trust-item">
-          <span class="trust-icon" aria-hidden="true">↻</span>
-          <div>
-            <strong>Everyday, considered.</strong>
-            <small>Practical details for life with dogs.</small>
-          </div>
+        <div>
+          <strong>Two colors. Your choice.</strong>
+          <small>Mix or match your free pair.</small>
         </div>
       </div>
 
-      <div class="product-details">
-        <details>
-          <summary>The thoughtful details</summary>
-          <div class="answer">
-            <p>
-              A firm platform extends the usable rear seating area
-              over the footwell, while the cover helps keep everyday
-              fur and dirt off your seats. Adjustable straps and a
-              fold-away format keep the idea simple.
-            </p>
-            <p>
-              The photos show the Owleys reference model. Final
-              Wag &amp; Wonder materials, dimensions, included parts,
-              and tested load limit require supplier confirmation.
-            </p>
-          </div>
-        </details>
+      <details>
+        <summary>What’s included in the offer?</summary>
+        <div class="answer">
+          Each $44.99 pair includes one paid extender and one free
+          extender, in your selected colors. Choosing two pairs
+          adds four extenders for $89.98. Shipping and taxes are
+          not calculated in this preview.
+        </div>
+      </details>
 
-        <details>
-          <summary>Fit &amp; measurements</summary>
-          <div class="answer">
-            <p>
-              Measure the rear bench and the gap behind your front
-              seats. Check the headrests and keep seat-belt attachment
-              points accessible. Exact dimensions are pending, so
-              vehicle compatibility cannot yet be confirmed.
-            </p>
-            <p>
-              <button class="text-button" data-open="fit">
-                Open the fit checklist →
-              </button>
-            </p>
-          </div>
-        </details>
+      <details>
+        <summary>Fit &amp; product details</summary>
+        <div class="answer">
+          <p>
+            The hard-bottom platform extends over the rear
+            footwell. Check your bench width, front-seat
+            clearance, headrests, and restraint access.
+          </p>
+          <p>
+            Final materials, dimensions, included components,
+            colors, and tested load limit require supplier
+            confirmation.
+            <button class="text-button" data-open="fit">
+              Open the fit guide
+            </button>
+          </p>
+        </div>
+      </details>
 
-        <details>
-          <summary>Care &amp; everyday use</summary>
-          <div class="answer">
-            Remove loose fur and dirt after outings. Follow the final
-            product care label before using water, cleaning products,
-            or a washing machine. Inspect straps, seams, and panels
-            regularly.
-          </div>
-        </details>
+      <details>
+        <summary>Care &amp; everyday use</summary>
+        <div class="answer">
+          Remove loose fur and dirt after outings. Follow the
+          final care label before washing or using cleaning
+          products. Check straps, seams, and panels regularly,
+          and stop using a damaged extender.
+        </div>
+      </details>
 
-        <details>
-          <summary>Delivery &amp; returns</summary>
-          <div class="answer">
-            Shipping regions, delivery estimates, shipping costs,
-            and return terms are being finalized. These will be
-            published before the store accepts orders. This preview
-            has a working bag; checkout is not connected.
-          </div>
-        </details>
-      </div>
+      <details>
+        <summary>Delivery &amp; returns</summary>
+        <div class="answer">
+          Shipping regions, charges, delivery estimates, and
+          return terms will be published before the store
+          accepts orders. The current shopping bag is a
+          design preview.
+        </div>
+      </details>
     </div>
   </section>
 
-  <nav class="wrap section-nav" aria-label="Explore the product">
+  <nav class="wrap section-nav" aria-label="Explore the extender">
     <a href="#details">The little details</a>
     <a href="#how">How it works</a>
     <a href="#faq">Good to know</a>
   </nav>
 
-  <section class="wrap intro-section" id="details">
-    <div>
-      <p class="eyebrow">SMALL DETAILS. BETTER DAYS OUT.</p>
-      <h2 class="serif">
-        Their seat.<br>
-        Your next <em>adventure.</em>
-      </h2>
+  <section class="wrap section" id="details">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">SMALL DETAILS. BETTER DAYS OUT.</p>
+        <h2 class="serif">
+          Their seat.<br>
+          Your next <em>adventure.</em>
+        </h2>
+      </div>
+
+      <p>
+        The park down the street. The cabin a few hours away.
+        A thoughtful back-seat setup makes room for the best
+        part of any plan: bringing them along.
+      </p>
     </div>
 
-    <p>
-      The park down the street. The cabin a few hours away.
-      The very important trip around the block. A thoughtful
-      back-seat setup makes room for the best part of any plan:
-      bringing them along.
-    </p>
-  </section>
+    <div class="features">
+      <article class="feature">
+        <h3>Room for the stretch.</h3>
+        <p>
+          A firm base bridges the footwell to create a broader
+          resting surface. A little more room for the paws,
+          the tail, and the turning around three times.
+        </p>
+      </article>
 
-  <section class="wrap features" aria-label="Why a back-seat extender">
-    <article class="feature">
-      <div class="feature-top">
-        <span>01 /</span>
-        <span class="line-icon" aria-hidden="true">⌗</span>
-      </div>
-      <h3>Room for the stretch.</h3>
-      <p>
-        A hard base bridges the footwell to create a broader resting
-        surface. A little more room for the paws, the tail, and the
-        turning around three times.
-      </p>
-    </article>
+      <article class="feature">
+        <h3>Bring the outside along.</h3>
+        <p>
+          A protective layer between your favorite passenger
+          and your upholstery. Because a good walk tends to
+          come home with you.
+        </p>
+      </article>
 
-    <article class="feature">
-      <div class="feature-top">
-        <span>02 /</span>
-        <span class="line-icon" aria-hidden="true">◇</span>
-      </div>
-      <h3>Bring the outside along.</h3>
-      <p>
-        A protective layer between your favorite passenger and
-        your upholstery. Because a good walk tends to come
-        home with you.
-      </p>
-    </article>
-
-    <article class="feature">
-      <div class="feature-top">
-        <span>03 /</span>
-        <span class="line-icon" aria-hidden="true">▱</span>
-      </div>
-      <h3>Back to your back seat.</h3>
-      <p>
-        A fold-away format for the time between outings.
-        Keep it nearby for the next “shall we?” and all
-        the tail-wagging that follows.
-      </p>
-    </article>
+      <article class="feature">
+        <h3>Back to your back seat.</h3>
+        <p>
+          A fold-away format for the time between outings.
+          Keep it nearby for the next “shall we?” and all
+          the tail-wagging that follows.
+        </p>
+      </article>
+    </div>
   </section>
 
   <section class="editorial">
     <div class="editorial-photo">
       <img
         src="https://owleys.com/wp-content/uploads/2022/08/Travel-Buddy-Mk.-II-Hard-Bottom-Featured-3-1-1024x1024.webp"
-        alt="White shepherd enjoying a comfortable spot in the car"
+        alt="White shepherd resting in a car extender"
         loading="lazy"
         width="1024"
         height="1024"
       >
-      <span>THE GOOD DAYS HAVE PAWS IN THEM.</span>
     </div>
 
     <div class="editorial-copy">
@@ -1067,19 +1193,15 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
       </h2>
 
       <p>
-        Some of the best moments happen on the way. The nose at
-        the window. The familiar turn toward the park. Their
-        absolute conviction that every drive is an adventure.
+        Some of the best moments happen on the way.
+        The nose at the window. The familiar turn toward
+        the park. Their absolute conviction that every
+        drive is an adventure.
       </p>
-
-      <a href="#product">
-        Make a little more room
-        <span class="arrow">→</span>
-      </a>
     </div>
   </section>
 
-  <section class="wrap how" id="how">
+  <section class="wrap section" id="how">
     <div class="section-heading">
       <div>
         <p class="eyebrow">READY FOR THE NEXT “LET’S GO”</p>
@@ -1094,50 +1216,38 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
 
     <div class="steps">
       <article class="step">
-        <span>01</span>
-        <div>
-          <h3>Start with the fit.</h3>
-          <p>
-            Measure your rear bench and footwell gap. Check
-            the headrest design against the final dimensions
-            and installation guide.
-          </p>
-        </div>
+        <h3>Start with the fit.</h3>
+        <p>
+          Measure your rear bench and footwell gap.
+          Check your headrests against the final
+          dimensions and installation guide.
+        </p>
       </article>
 
       <article class="step">
-        <span>02</span>
-        <div>
-          <h3>Unfold. Position. Adjust.</h3>
-          <p>
-            Set up the base and straps according to the supplied
-            instructions. Keep seat belts and restraint points
-            accessible.
-          </p>
-        </div>
+        <h3>Unfold. Position. Adjust.</h3>
+        <p>
+          Set up the base and straps according to the
+          supplied instructions. Keep seat belts and
+          restraint points accessible.
+        </p>
       </article>
 
       <article class="step">
-        <span>03</span>
-        <div>
-          <h3>Buckle up. Head out.</h3>
-          <p>
-            Use an appropriate dog travel restraint separately.
-            Double-check the setup, pack their leash, and
-            enjoy the road together.
-          </p>
-        </div>
+        <h3>Buckle up. Head out.</h3>
+        <p>
+          Use an appropriate pet travel restraint separately.
+          Double-check the setup, pack their leash, and
+          enjoy the road together.
+        </p>
       </article>
     </div>
 
-    <div class="safety">
-      <span aria-hidden="true">ⓘ</span>
-      <p>
-        A comfort accessory, not a crash restraint. The extender
-        does not replace a suitable pet travel harness or other
-        appropriate restraint.
-      </p>
-    </div>
+    <p class="safety">
+      A comfort accessory, not a crash restraint.
+      The extender does not replace a suitable pet travel
+      harness or other appropriate restraint.
+    </p>
   </section>
 
   <section class="fit-banner">
@@ -1145,112 +1255,95 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
       <div>
         <p class="eyebrow">A LITTLE CHECK. A BETTER FIT.</p>
         <h2 class="serif">
-          Made for your<br>
-          <em>kind of adventure?</em>
+          Get to know<br>
+          <em>your space.</em>
         </h2>
       </div>
 
       <p>
-        Car interiors come in all shapes and sizes. A quick
-        look at your back seat helps you know what to measure
-        before you make it theirs.
+        Car interiors come in all shapes and sizes.
+        Check what to measure before you make it theirs.
       </p>
 
       <button class="button light" data-open="fit">
         Open the fit guide
-        <span class="arrow">↗</span>
       </button>
     </div>
   </section>
 
-  <section class="wrap faq" id="faq">
+  <section class="wrap section faq" id="faq">
     <div>
       <p class="eyebrow">GOOD QUESTIONS. CLEAR ANSWERS.</p>
+
       <h2 class="serif">
         Before the<br>
         <em>next outing.</em>
       </h2>
+
       <p class="faq-intro">
         The useful things to know, all in one place.
-        A little less wondering. A little more getting out there.
+        A little less wondering. A little more getting
+        out there.
       </p>
     </div>
 
     <div class="questions">
       <details>
-        <summary>Will it fit my car, truck, or SUV?</summary>
+        <summary>How does buy one, get one free work?</summary>
         <div class="answer">
-          Fit depends on the rear bench, footwell gap, headrests,
-          and seat-belt access. Exact product specifications are
-          pending. The fit guide helps you prepare measurements;
-          it does not confirm compatibility.
+          Choose a color for your first extender and your
+          free extender. Add one pair to receive two extenders
+          for $44.99 total, before any applicable shipping and
+          taxes. The free item appears automatically in the
+          preview bag.
         </div>
       </details>
 
       <details>
-        <summary>Is the hard bottom a safety restraint?</summary>
+        <summary>Can I choose two different colors?</summary>
         <div class="answer">
-          No. It provides a resting surface and seat coverage.
-          Use an appropriate pet travel restraint separately and
-          follow the vehicle, restraint, and product instructions.
+          Yes. Choose Black or Black &amp; Tan separately for each
+          extender. The selected colors are saved with your pair
+          in the bag. Final color availability requires supplier
+          confirmation.
+        </div>
+      </details>
+
+      <details>
+        <summary>Will it fit my car, truck, or SUV?</summary>
+        <div class="answer">
+          Fit depends on bench width, footwell clearance,
+          headrests, and restraint access. Final dimensions
+          are pending. The fit guide helps you prepare
+          measurements; it does not confirm compatibility.
         </div>
       </details>
 
       <details>
         <summary>How much weight does it support?</summary>
         <div class="answer">
-          A tested load rating has not been confirmed for the
-          Wag &amp; Wonder product. We will publish the
-          supplier-verified limit before accepting orders.
-          Do not rely on the reference model’s rating.
+          A tested load limit has not been confirmed for the
+          Wag &amp; Wonder product. We will publish
+          supplier-verified specifications before accepting
+          orders. Do not rely on the reference model’s rating.
         </div>
       </details>
 
       <details>
-        <summary>Can someone sit beside my dog?</summary>
+        <summary>Can I order today?</summary>
         <div class="answer">
-          Passenger compatibility depends on the final design
-          and your vehicle. That configuration has not been
-          verified. Remove the extender whenever it interferes
-          with a passenger seat or seat-belt access.
-        </div>
-      </details>
-
-      <details>
-        <summary>Can I wash the cover?</summary>
-        <div class="answer">
-          Follow the final product care label. Materials and
-          washing instructions are still being verified; this
-          preview does not recommend machine washing.
-        </div>
-      </details>
-
-      <details>
-        <summary>Can I place an order today?</summary>
-        <div class="answer">
-          This is an interactive store design preview. You can
-          explore the photos, use the fit checklist, and try
-          the shopping bag. The $109 price is illustrative.
-          No order or payment is accepted until the product
-          details, store policies, and checkout are confirmed.
+          This is an interactive design preview. Explore the
+          photos, choose colors, and try the offer in the bag.
+          No order or payment is accepted until the supplier,
+          specifications, policies, and checkout are confirmed.
         </div>
       </details>
     </div>
   </section>
 
-  <section class="closing">
-    <p class="eyebrow">LIFE IS BETTER WITH A CO-PILOT</p>
-    <h2 class="serif">
-      More room.<br>
-      <em>More together.</em>
-    </h2>
-    <a class="button" href="#product">
-      Meet your next travel companion
-      <span class="arrow">→</span>
-    </a>
-  </section>
-
 </main>
+
+<!-- Bottom "More room. More together." promotion removed. -->
 
 <footer class="wrap footer">
   <div class="footer-top">
@@ -1275,59 +1368,58 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
       <strong>HERE TO HELP</strong>
       <button data-open="fit">Fit guide</button>
       <a href="#faq">Common questions</a>
-      <button data-open="buying">Buying information</button>
-      <button data-open="credits">Photography credits</button>
+      <button data-open="credits">Photography information</button>
     </div>
   </div>
 
   <div class="footer-bottom">
     <p>
-      © <span id="year">2026</span> Wag &amp; Wonder.
-      A little more play.
+      © <span id="year"></span> Wag &amp; Wonder.
     </p>
-
     <p>
       Independent store concept. Reference photography © Owleys;
-      no affiliation implied. Product specifications and store
-      policies require confirmation before launch.
+      no affiliation implied. Product, colors, offer fulfillment,
+      and store policies require confirmation before launch.
     </p>
   </div>
 </footer>
 
-<aside class="sticky-buy" aria-label="Quick purchase">
+<!-- Mobile purchase bar -->
+<aside class="mobile-buy" aria-label="Quick purchase">
   <div>
-    <strong>The Back-Seat Extender</strong>
-    <small>$109.00 · Preview price</small>
+    <strong>Buy one, get one free</strong>
+    <small id="mobile-summary">
+      2 extenders · $44.99 total
+    </small>
   </div>
-  <button class="button" id="mobile-add">
-    Add to bag
-    <span class="arrow">→</span>
-  </button>
+
+  <button class="button" id="mobile-add">Add pair</button>
 </aside>
 
 <!-- Shopping bag -->
 <dialog class="cart" id="cart" aria-labelledby="cart-title">
-  <div class="modal-top">
+  <div class="modal-head">
     <h2 class="serif" id="cart-title">Your bag<em>.</em></h2>
-    <button
-      class="icon-btn"
-      data-close
-      aria-label="Close shopping bag"
-    >×</button>
+    <button class="icon" data-close aria-label="Close bag">
+      ×
+    </button>
   </div>
 
-  <div class="cart-content" id="cart-content"></div>
+  <div class="cart-items" id="cart-items"></div>
 
-  <div class="cart-bottom" id="cart-bottom">
-    <div class="subtotal">
+  <div class="cart-footer" id="cart-footer">
+    <div class="total-row">
       <span>Subtotal</span>
       <strong id="subtotal">$0.00</strong>
     </div>
 
-    <p>
-      USD · Preview pricing. Shipping and taxes are not calculated.<br>
-      No payment or order is submitted through this preview.
-    </p>
+    <div class="saving-row">
+      <span>Free-item savings</span>
+      <span id="savings">$0.00</span>
+    </div>
+
+    <p id="bag-summary"></p>
+    <p>Shipping and taxes are not calculated. Preview only.</p>
 
     <button
       class="button"
@@ -1336,51 +1428,49 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
       aria-controls="checkout-note"
     >
       Checkout information
-      <span class="arrow">→</span>
     </button>
 
-    <div class="modal-note" id="checkout-note" hidden>
-      Checkout will be available after the supplier,
-      specifications, shipping terms, and return policy are
-      confirmed. Your preview bag is saved on this device.
+    <div class="note" id="checkout-note" hidden>
+      This preview does not accept payments or submit orders.
+      A connected checkout must independently apply the
+      buy-one-get-one-free offer and validate variants,
+      stock, tax, and shipping before launch.
     </div>
 
-    <button class="button light" data-close>Keep exploring</button>
+    <button class="button light" data-close>
+      Keep exploring
+    </button>
   </div>
 </dialog>
 
-<!-- Vehicle fit guide -->
+<!-- Fit guide -->
 <dialog class="modal" id="fit" aria-labelledby="fit-title">
-  <p class="eyebrow">A GOOD FIT STARTS HERE</p>
-
-  <div class="modal-top">
-    <h2 class="serif" id="fit-title">Get to know your space.</h2>
-    <button
-      class="icon-btn"
-      data-close
-      aria-label="Close fit guide"
-    >×</button>
+  <div class="modal-head">
+    <h2 class="serif" id="fit-title">A good fit starts here.</h2>
+    <button class="icon" data-close aria-label="Close fit guide">
+      ×
+    </button>
   </div>
 
   <p>
-    Grab a tape measure and check these four things in your
-    vehicle. Save your measurements to compare with the final
-    product specifications.
+    Grab a tape measure and check these four things.
+    Compare your measurements with final product
+    specifications before ordering.
   </p>
 
-  <div class="fit-checks">
+  <div class="checklist">
     <label>
       <input type="checkbox" data-fit>
       <span>
-        <strong>Rear bench width</strong>
-        <small>Measure the usable space between the doors.</small>
+        Rear bench width
+        <small>Measure usable space between the doors.</small>
       </span>
     </label>
 
     <label>
       <input type="checkbox" data-fit>
       <span>
-        <strong>Space behind the front seats</strong>
+        Space behind the front seats
         <small>
           Measure with the front seats in normal driving positions.
         </small>
@@ -1390,10 +1480,9 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
     <label>
       <input type="checkbox" data-fit>
       <span>
-        <strong>Headrests &amp; attachment points</strong>
+        Headrests and attachment points
         <small>
-          Compare the headrest design with the final installation
-          requirements.
+          Compare the design with final installation requirements.
         </small>
       </span>
     </label>
@@ -1401,10 +1490,8 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
     <label>
       <input type="checkbox" data-fit>
       <span>
-        <strong>Seat belts &amp; restraint access</strong>
-        <small>
-          Keep your dog’s travel restraint attachment points clear.
-        </small>
+        Seat belts and restraint access
+        <small>Keep attachment points clear and accessible.</small>
       </span>
     </label>
   </div>
@@ -1413,112 +1500,81 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
     0 of 4 checks complete.
   </p>
 
-  <div class="modal-note">
-    Final dimensions and tested load limit are pending.
-    Completing this checklist does not confirm compatibility.
-    Compare your measurements with the supplier-verified
-    specifications before ordering.
+  <div class="note">
+    Final dimensions and load limits are pending. Completing
+    this checklist does not confirm vehicle compatibility.
   </div>
 </dialog>
 
-<!-- Photography information -->
+<!-- Photo credits -->
 <dialog class="modal" id="credits" aria-labelledby="credits-title">
-  <p class="eyebrow">PHOTOGRAPHY CREDITS</p>
-
-  <div class="modal-top">
-    <h2 class="serif" id="credits-title">
-      A closer look at the idea.
-    </h2>
+  <div class="modal-head">
+    <h2 class="serif" id="credits-title">About the photography.</h2>
     <button
-      class="icon-btn"
+      class="icon"
       data-close
-      aria-label="Close photo credits"
+      aria-label="Close photography information"
     >×</button>
   </div>
 
   <p>
-    The photos in this store concept show the
-    <strong>Owleys Travel Buddy Mk. II</strong>.
-    They are visual references for the hard-bottom back-seat
-    extender concept.
+    These reference photos show the Owleys Travel Buddy Mk. II
+    in Black &amp; Tan. They do not depict an all-black variant or
+    establish a supplier relationship with Wag &amp; Wonder.
   </p>
 
-  <p style="margin-top:15px">
-    Wag &amp; Wonder is an independent store concept.
-    These photos do not establish a supplier relationship or
-    imply an affiliation with Owleys. Confirm the final product,
-    photography rights, and specifications before commercial launch.
-  </p>
-
-  <a
-    class="source-link"
-    href="https://owleys.com/dog-hammock-travel-buddy-ii/"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    View the original product &amp; photography ↗
-  </a>
-</dialog>
-
-<!-- Buying information -->
-<dialog class="modal" id="buying" aria-labelledby="buying-title">
-  <p class="eyebrow">CLEAR FROM THE START</p>
-
-  <div class="modal-top">
-    <h2 class="serif" id="buying-title">Before you buy.</h2>
-    <button
-      class="icon-btn"
-      data-close
-      aria-label="Close buying information"
-    >×</button>
+  <div class="note">
+    Confirm your product, available colors, and photography
+    rights before commercial launch. Replace reference photos
+    with authorized photos of your exact SKU.
   </div>
 
-  <p>
-    This is an interactive design preview. The shopping bag
-    works on this device, but it does not create an order
-    or collect a payment.
+  <p style="margin-top:20px">
+    <a
+      class="text-button"
+      href="https://owleys.com/dog-hammock-travel-buddy-ii/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      View the original photography
+    </a>
   </p>
-
-  <div class="modal-note">
-    Before launch: confirm the supplier, final product details,
-    price, shipping regions and charges, delivery estimates,
-    return policy, business contact details, photography rights,
-    and checkout.
-  </div>
 </dialog>
 
-<!-- Fullscreen gallery -->
+<!-- Fullscreen image gallery -->
 <dialog class="zoom" id="zoom" aria-labelledby="zoom-title">
-  <div class="zoom-top">
+  <div class="zoom-head">
     <span id="zoom-title">
       The Back-Seat Extender · Photo
       <span id="zoom-index">1</span> of 4
     </span>
 
     <button
-      class="icon-btn"
+      class="icon"
       data-close
       aria-label="Close enlarged photo"
     >×</button>
   </div>
 
   <div class="zoom-stage">
-    <img id="zoom-photo" alt="Enlarged product reference photo">
+    <img id="zoom-photo" alt="Enlarged reference photo">
+
     <button
-      class="icon-btn"
-      id="prev-photo"
+      class="icon"
+      id="previous"
       aria-label="Previous photo"
-    >←</button>
+    >‹</button>
+
     <button
-      class="icon-btn"
-      id="next-photo"
+      class="icon"
+      id="next"
       aria-label="Next photo"
-    >→</button>
+    >›</button>
   </div>
 
-  <p class="zoom-caption">
-    Reference photography: Owleys Travel Buddy Mk. II ·
-    Use the arrow keys to explore.
+  <p>
+    Reference photography: Owleys · Black &amp; Tan ·
+    Use arrow keys to explore.
   </p>
 </dialog>
 
@@ -1526,34 +1582,39 @@ dialog::backdrop{background:#202b2275;backdrop-filter:blur(5px)}
 
 <script>
 /*
-  PREVIEW CONFIGURATION
-  Confirm product specifications and store policies before
-  connecting a real checkout.
+  STORE PREVIEW SETTINGS
+
+  One paid extender + one free extender = one pair.
+  Each pair costs $44.99.
+
+  A real checkout must apply the same offer independently
+  on the server or commerce platform.
 */
-const PRICE = 109;
-const KEY = 'wag-wonder-bag-v3';
+const PRICE = 44.99;
+const KEY = 'wag-wonder-bogo-v1';
+const COLORS = ['Black & Tan', 'Black'];
 const BASE = 'https://owleys.com/wp-content/uploads/';
 
 const photos = [
   {
     src: BASE +
       '2022/08/Travel-Buddy-Mk.-II-Hard-Bottom-Dog-Car-Hammock-Featured.webp',
-    alt: 'Golden retriever resting in a hard-bottom back-seat car hammock'
+    alt: 'Golden retriever in the Black and Tan reference extender'
   },
   {
     src: BASE +
       '2022/08/Travel-Buddy-Mk.-II-Hard-Bottom-Gallery-7-1024x1024.webp',
-    alt: 'Hard-bottom dog hammock installed across the back seat'
+    alt: 'Black and Tan reference extender installed across a rear bench'
   },
   {
     src: BASE +
       '2026/09/Hard-Bottom-Travel-Buddy-Mk.-II-Dog-Seat-Cover-Gallery-2-1024x1024.webp',
-    alt: 'Close-up of the straps and metal attachment hardware'
+    alt: 'Metal attachment hardware and tan trim'
   },
   {
     src: BASE +
       '2022/08/Hard-Bottom-Travel-Buddy-Mk.-II-Dog-Seat-Cover-Gallery-6-1024x1024.webp',
-    alt: 'Close-up of the dark textured seat cover fabric'
+    alt: 'Reference product fabric close-up'
   }
 ];
 
@@ -1563,63 +1624,91 @@ const $$ = selector => [
   ...document.querySelectorAll(selector)
 ];
 
-const money = amount => new Intl.NumberFormat('en-US', {
+const money = value => new Intl.NumberFormat('en-US', {
   style: 'currency',
   currency: 'USD'
-}).format(amount);
+}).format(value);
 
-const clamp = (value, minimum = 1) => Math.max(
-  minimum,
-  Math.min(10, Math.floor(Number(value) || minimum))
+const quantity = value => Math.max(
+  1,
+  Math.min(10, Math.floor(Number(value) || 1))
 );
 
+let bag = [];
 let photo = 0;
-let bag = 0;
-let toastTimer;
+let timer;
+let touchX = null;
 
-try {
-  bag = clamp(
-    JSON.parse(localStorage.getItem(KEY))?.quantity || 0,
-    0
-  );
-} catch {
-  // Storage is optional. The bag still works without it.
+/*
+  Each bag entry stores the two color choices and
+  the number of pairs with that exact combination.
+*/
+function cleanBag(value) {
+  if (!Array.isArray(value)) return [];
+
+  let remaining = 10;
+
+  return value
+    .slice(0, 10)
+    .filter(item =>
+      item &&
+      COLORS.includes(item.paid) &&
+      COLORS.includes(item.free)
+    )
+    .map(item => {
+      const count = Math.min(
+        remaining,
+        quantity(item.qty)
+      );
+
+      remaining -= count;
+
+      return {
+        paid: item.paid,
+        free: item.free,
+        qty: count
+      };
+    })
+    .filter(item => item.qty > 0);
 }
 
-function showToast(message) {
-  clearTimeout(toastTimer);
+try {
+  bag = cleanBag(
+    JSON.parse(localStorage.getItem(KEY))
+  );
+} catch {
+  // Shopping still works if browser storage is unavailable.
+}
+
+function pairs() {
+  return bag.reduce(
+    (total, item) => total + item.qty,
+    0
+  );
+}
+
+function save() {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(bag));
+  } catch {
+    // Browser storage is optional.
+  }
+
+  renderBag();
+}
+
+function toast(message) {
+  clearTimeout(timer);
 
   $('#toast').textContent = message;
-  $('#toast').classList.add('show');
+  $('#toast').classList.add('visible');
 
-  toastTimer = setTimeout(() => {
-    $('#toast').classList.remove('show');
+  timer = setTimeout(() => {
+    $('#toast').classList.remove('visible');
   }, 2500);
 }
 
-function selectPhoto(index) {
-  photo = (index + photos.length) % photos.length;
-
-  $('#main-photo').src = photos[photo].src;
-  $('#main-photo').alt = photos[photo].alt;
-
-  $('#zoom-photo').src = photos[photo].src;
-  $('#zoom-photo').alt = photos[photo].alt;
-
-  $('#photo-index').textContent =
-    String(photo + 1).padStart(2, '0');
-
-  $('#zoom-index').textContent = photo + 1;
-
-  $$('[data-photo]').forEach((button, index) => {
-    button.setAttribute(
-      'aria-pressed',
-      String(photo === index)
-    );
-  });
-}
-
-function syncScrollLock() {
+function syncLock() {
   document.body.classList.toggle(
     'lock',
     Boolean($('dialog[open]'))
@@ -1631,45 +1720,94 @@ function openDialog(id) {
 
   if (dialog && !dialog.open) {
     dialog.showModal();
-    syncScrollLock();
   }
 
   if (id === 'zoom') {
     selectPhoto(photo);
   }
+
+  syncLock();
 }
 
 function closeDialog(dialog) {
-  if (!dialog) return;
-  dialog.close();
-  syncScrollLock();
+  if (dialog) dialog.close();
+  syncLock();
 }
 
-function renderBag() {
-  $('#count').textContent = bag;
+/* Product gallery */
+function selectPhoto(index) {
+  photo = (index + photos.length) % photos.length;
 
-  $('.bag-btn').setAttribute(
+  for (const id of ['main-photo', 'zoom-photo']) {
+    $('#' + id).src = photos[photo].src;
+    $('#' + id).alt = photos[photo].alt;
+  }
+
+  $('#photo-index').textContent =
+    String(photo + 1).padStart(2, '0');
+
+  $('#zoom-index').textContent = photo + 1;
+
+  $$('[data-photo]').forEach((button, index) => {
+    button.setAttribute(
+      'aria-pressed',
+      String(index === photo)
+    );
+  });
+}
+
+/* Update product-page offer text and button. */
+function updateSelection() {
+  const count = quantity($('#quantity').value);
+
+  $('#quantity').value = count;
+
+  $('#selection-summary').textContent =
+    `${count} × ${$('#paid-color').value} + ` +
+    `${count} × ${$('#free-color').value} free.`;
+
+  $('#add').textContent =
+    `Add ${count * 2} to bag — ${money(count * PRICE)}`;
+
+  $('#mobile-summary').textContent =
+    `${count * 2} extenders · ${money(count * PRICE)} total`;
+}
+
+/* Shopping bag rendering */
+function renderBag() {
+  const count = pairs();
+
+  $('#bag-count').textContent = count * 2;
+
+  $('.bag-button').setAttribute(
     'aria-label',
-    `Open shopping bag, ${bag} ${bag === 1 ? 'item' : 'items'}`
+    `Open bag, ${count * 2} extenders`
   );
 
-  $('#subtotal').textContent = money(bag * PRICE);
-  $('#cart-bottom').hidden = bag === 0;
+  $('#cart-footer').hidden = count === 0;
+  $('#subtotal').textContent = money(count * PRICE);
+  $('#savings').textContent = money(count * PRICE);
+
+  $('#bag-summary').textContent =
+    `${count * 2} extenders: ${count} paid + ${count} free.`;
 
   $('#checkout-note').hidden = true;
-  $('#checkout-info').setAttribute('aria-expanded', 'false');
 
-  if (bag === 0) {
-    $('#cart-content').innerHTML = `
+  $('#checkout-info').setAttribute(
+    'aria-expanded',
+    'false'
+  );
+
+  if (count === 0) {
+    $('#cart-items').innerHTML = `
       <div class="empty">
         <h3>A little room for adventure.</h3>
         <p>
           Your bag is empty.<br>
-          Meet your favorite passenger’s next favorite spot.
+          Choose your colors and add your free pair.
         </p>
         <button class="button" data-close>
           Explore the extender
-          <span class="arrow">→</span>
         </button>
       </div>
     `;
@@ -1677,96 +1815,110 @@ function renderBag() {
     return;
   }
 
-  $('#cart-content').innerHTML = `
-    <article class="cart-row">
-      <img
-        src="${photos[0].src}"
-        alt="The Back-Seat Extender"
-      >
+  $('#cart-items').innerHTML = bag.map((item, index) => `
+    <article class="cart-card">
+      <div class="cart-product">
+        <img
+          src="${photos[0].src}"
+          alt="Black and Tan reference model; selected colors listed alongside"
+        >
 
-      <div>
-        <h3>The Back-Seat Extender</h3>
-        <p>Charcoal · Store preview</p>
+        <div>
+          <h3>The Back-Seat Extender</h3>
 
-        <span class="cart-unit-price">
-          ${money(PRICE)}
-        </span>
+          <p>${item.qty} × ${item.paid}</p>
 
-        <div class="cart-row-bottom">
-          <div class="qty">
-            <button
-              data-change="-1"
-              aria-label="Decrease bag quantity"
-            >−</button>
+          <p class="free-label">
+            ${item.qty} × ${item.free} — FREE
+          </p>
 
-            <input
-              id="bag-quantity"
-              type="number"
-              min="1"
-              max="10"
-              value="${bag}"
-              inputmode="numeric"
-              aria-label="Bag quantity"
-            >
-
-            <button
-              data-change="1"
-              aria-label="Increase bag quantity"
-            >+</button>
-          </div>
-
-          <button class="text-button" id="remove">
-            Remove
-          </button>
+          <p class="cart-price">
+            ${money(item.qty * PRICE)} ·
+            ${item.qty * 2} extenders
+          </p>
         </div>
       </div>
+
+      <div class="cart-controls">
+        <div class="quantity">
+          <button
+            data-change="-1"
+            data-line="${index}"
+            aria-label="Decrease pair quantity for bundle ${index + 1}"
+          >−</button>
+
+          <input
+            type="number"
+            data-bag-qty="${index}"
+            min="1"
+            max="10"
+            value="${item.qty}"
+            aria-label="Pair quantity for bundle ${index + 1}"
+          >
+
+          <button
+            data-change="1"
+            data-line="${index}"
+            aria-label="Increase pair quantity for bundle ${index + 1}"
+          >+</button>
+        </div>
+
+        <button
+          class="text-button"
+          data-remove="${index}"
+        >
+          Remove pair${item.qty > 1 ? 's' : ''}
+        </button>
+      </div>
     </article>
-  `;
+  `).join('');
 }
 
-function updateBag(quantity) {
-  bag = clamp(quantity, 0);
+/* Add the paid and free item together. */
+function add() {
+  updateSelection();
 
-  try {
-    localStorage.setItem(
-      KEY,
-      JSON.stringify({ quantity: bag })
-    );
-  } catch {
-    // Ignore unavailable browser storage.
-  }
+  const count = quantity($('#quantity').value);
 
-  renderBag();
-}
-
-function addToBag() {
-  const requested = clamp($('#quantity').value);
-  $('#quantity').value = requested;
-
-  if (bag === 10) {
-    showToast('The preview bag holds up to 10 extenders.');
+  if (pairs() + count > 10) {
+    toast('The preview bag holds up to 10 pairs.');
     openDialog('cart');
     return;
   }
 
-  const exceedsLimit = bag + requested > 10;
+  const paid = $('#paid-color').value;
+  const free = $('#free-color').value;
 
-  updateBag(bag + requested);
+  const existing = bag.find(item =>
+    item.paid === paid &&
+    item.free === free
+  );
+
+  if (existing) {
+    existing.qty += count;
+  } else {
+    bag.push({
+      paid,
+      free,
+      qty: count
+    });
+  }
+
+  save();
   openDialog('cart');
 
-  showToast(
-    exceedsLimit
-      ? 'Your bag has reached the 10-item limit.'
-      : 'A little adventure, added to your bag.'
+  toast(
+    `${count * 2} extenders added — including ${count} free.`
   );
 }
 
-/* Delegated controls also work inside the dynamic cart. */
+/* Delegated click handlers */
 document.addEventListener('click', event => {
   const opener = event.target.closest('[data-open]');
   const closer = event.target.closest('[data-close]');
   const thumbnail = event.target.closest('[data-photo]');
-  const quantityButton = event.target.closest('[data-change]');
+  const change = event.target.closest('[data-change]');
+  const remove = event.target.closest('[data-remove]');
 
   if (opener) {
     openDialog(opener.dataset.open);
@@ -1780,37 +1932,67 @@ document.addEventListener('click', event => {
     selectPhoto(Number(thumbnail.dataset.photo));
   }
 
-  if (quantityButton) {
-    const direction = Number(quantityButton.dataset.change);
-    const nextQuantity = bag + direction;
+  if (change) {
+    const index = Number(change.dataset.line);
+    const difference = Number(change.dataset.change);
 
-    if (nextQuantity > 10) {
-      showToast('The preview bag holds up to 10 extenders.');
+    if (!bag[index]) return;
+
+    if (difference > 0 && pairs() === 10) {
+      toast('The preview bag holds up to 10 pairs.');
       return;
     }
 
-    updateBag(nextQuantity);
+    bag[index].qty += difference;
+
+    if (bag[index].qty <= 0) {
+      bag.splice(index, 1);
+    }
+
+    save();
 
     const replacement = document.querySelector(
-      `#cart [data-change="${direction}"]`
+      `[data-line="${index}"][data-change="${difference}"]`
     );
 
-    if (replacement) {
-      replacement.focus();
-    } else {
-      $('#cart [data-close]').focus();
-    }
+    (replacement || $('#cart [data-close]')).focus();
   }
 
-  if (event.target.closest('#remove')) {
-    updateBag(0);
+  if (remove) {
+    bag.splice(Number(remove.dataset.remove), 1);
+
+    save();
     $('#cart [data-close]').focus();
-    showToast('Extender removed from your bag.');
+
+    toast('Pair removed from your bag.');
   }
 });
 
+/* Manual bag quantity changes */
+$('#cart-items').addEventListener('change', event => {
+  if (!event.target.matches('[data-bag-qty]')) return;
+
+  const index = Number(event.target.dataset.bagQty);
+
+  if (!bag[index]) return;
+
+  const otherPairs = pairs() - bag[index].qty;
+
+  bag[index].qty = Math.min(
+    quantity(event.target.value),
+    10 - otherPairs
+  );
+
+  save();
+
+  document.querySelector(
+    `[data-bag-qty="${index}"]`
+  )?.focus();
+});
+
+/* Modal controls */
 $$('dialog').forEach(dialog => {
-  dialog.addEventListener('close', syncScrollLock);
+  dialog.addEventListener('close', syncLock);
 
   dialog.addEventListener('click', event => {
     if (event.target !== dialog) return;
@@ -1827,33 +2009,32 @@ $$('dialog').forEach(dialog => {
   });
 });
 
-$('#minus').addEventListener('click', () => {
-  $('#quantity').value = clamp(
+/* Product quantity and colors */
+$('#minus').onclick = () => {
+  $('#quantity').value = quantity(
     Number($('#quantity').value) - 1
   );
-});
 
-$('#plus').addEventListener('click', () => {
-  $('#quantity').value = clamp(
+  updateSelection();
+};
+
+$('#plus').onclick = () => {
+  $('#quantity').value = quantity(
     Number($('#quantity').value) + 1
   );
-});
 
-$('#quantity').addEventListener('change', () => {
-  $('#quantity').value = clamp($('#quantity').value);
-});
+  updateSelection();
+};
 
-$('#add').addEventListener('click', addToBag);
-$('#mobile-add').addEventListener('click', addToBag);
+for (const id of ['quantity', 'paid-color', 'free-color']) {
+  $('#' + id).addEventListener('change', updateSelection);
+}
 
-$('#cart-content').addEventListener('change', event => {
-  if (event.target.id === 'bag-quantity') {
-    updateBag(clamp(event.target.value));
-    $('#bag-quantity')?.focus();
-  }
-});
+$('#add').onclick = add;
+$('#mobile-add').onclick = add;
 
-$('#checkout-info').addEventListener('click', () => {
+/* Checkout information: no payment is processed. */
+$('#checkout-info').onclick = () => {
   const note = $('#checkout-note');
 
   note.hidden = !note.hidden;
@@ -1866,64 +2047,61 @@ $('#checkout-info').addEventListener('click', () => {
   if (!note.hidden) {
     note.scrollIntoView({ block: 'nearest' });
   }
-});
+};
 
-/* Gallery controls */
-$('#prev-photo').addEventListener('click', () => {
-  selectPhoto(photo - 1);
-});
-
-$('#next-photo').addEventListener('click', () => {
-  selectPhoto(photo + 1);
-});
+/* Gallery navigation */
+$('#previous').onclick = () => selectPhoto(photo - 1);
+$('#next').onclick = () => selectPhoto(photo + 1);
 
 $('#zoom').addEventListener('keydown', event => {
-  if (event.key === 'ArrowLeft') {
+  if (
+    event.key === 'ArrowLeft' ||
+    event.key === 'ArrowRight'
+  ) {
     event.preventDefault();
-    selectPhoto(photo - 1);
-  }
 
-  if (event.key === 'ArrowRight') {
-    event.preventDefault();
-    selectPhoto(photo + 1);
+    selectPhoto(
+      photo + (event.key === 'ArrowLeft' ? -1 : 1)
+    );
   }
 });
 
-let touchStartX = null;
-
+/* Swipe through photos on mobile. */
 $('.main-photo').addEventListener('touchstart', event => {
-  touchStartX = event.changedTouches[0].clientX;
+  touchX = event.changedTouches[0].clientX;
 }, { passive: true });
 
 $('.main-photo').addEventListener('touchend', event => {
-  if (touchStartX === null) return;
+  if (touchX === null) return;
 
   const difference =
-    event.changedTouches[0].clientX - touchStartX;
+    event.changedTouches[0].clientX - touchX;
 
   if (Math.abs(difference) > 50) {
-    selectPhoto(photo + (difference < 0 ? 1 : -1));
+    selectPhoto(
+      photo + (difference < 0 ? 1 : -1)
+    );
   }
 
-  touchStartX = null;
+  touchX = null;
 }, { passive: true });
 
-/* Interactive measurement checklist */
+/* Fit checklist */
 $$('[data-fit]').forEach(checkbox => {
-  checkbox.addEventListener('change', () => {
+  checkbox.onchange = () => {
     const completed = $$('[data-fit]:checked').length;
 
     $('#fit-status').textContent = completed === 4
       ? '4 of 4 checks complete. Compare your measurements with the final specifications.'
       : `${completed} of 4 checks complete.`;
-  });
+  };
 });
 
-/* Show the mobile purchase bar after scrolling past the main button. */
+/* Mobile purchase bar */
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
-      $('.sticky-buy').classList.toggle(
+      $('.mobile-buy').classList.toggle(
         'visible',
         !entry.isIntersecting &&
         entry.boundingClientRect.bottom < 0
@@ -1931,33 +2109,32 @@ if ('IntersectionObserver' in window) {
     });
   });
 
-  observer.observe($('#buy'));
+  observer.observe($('#purchase'));
 }
 
-/* Keep the preview bag synchronized between tabs. */
+/* Synchronize the saved bag between tabs. */
 window.addEventListener('storage', event => {
   if (event.key !== KEY) return;
 
   try {
-    bag = clamp(
-      JSON.parse(event.newValue)?.quantity || 0,
-      0
-    );
-
+    bag = cleanBag(JSON.parse(event.newValue));
     renderBag();
   } catch {
     // Ignore malformed storage.
   }
 });
 
+/* Initialize page */
 $$('[data-img]').forEach(image => {
   image.src = photos[Number(image.dataset.img)].src;
 });
 
 $('#year').textContent = new Date().getFullYear();
 
+updateSelection();
 renderBag();
 selectPhoto(0);
 </script>
+
 </body>
 </html>
